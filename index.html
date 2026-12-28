@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061b16">
+  <title>Džemat Mihatovići — Digitalna vaktija</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="screen">
+    <div class="lantern-light lantern-left-a" aria-hidden="true"></div>
+    <div class="lantern-light lantern-left-b" aria-hidden="true"></div>
+    <div class="lantern-light lantern-right-a" aria-hidden="true"></div>
+    <div class="lantern-light lantern-right-b" aria-hidden="true"></div>
+    <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+    <header class="masthead">
+      <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+      <div class="brand">
+        <div class="crescent">☾ <span>۞</span></div>
+        <div class="eyebrow">DŽEMAT</div>
+        <h1>MIHATOVIĆI</h1>
+        <div class="rule"><i></i></div>
+      </div>
+    </header>
+
+    <section class="clock-area">
+      <div id="clock" class="clock">00:00:00</div>
+      <div class="date-line"><span id="gregorian">Učitavanje datuma…</span></div>
+      <div class="hijri-line">▦ <span id="hijri">Učitavanje hidžretskog datuma…</span></div>
+    </section>
+
+    <section class="now-panel">
+      <div class="mosque-mark">☪</div>
+      <div class="current">
+        <span class="panel-label">TRENUTNI NAMAZ</span>
+        <strong id="current-prayer">UČITAVANJE</strong>
+      </div>
+      <div class="panel-divider"></div>
+      <div class="countdown">
+        <span class="panel-label">VRIJEME DO NAREDNOG NAMAZA</span>
+        <strong id="countdown">--:--:--</strong>
+      </div>
+    </section>
+
+    <section id="prayer-grid" class="prayer-grid" aria-label="Dnevna vaktija">
+      <article class="prayer-card"><div class="prayer-icon">☼</div><span>Sabah</span><strong id="fajr">—:—</strong></article>
+      <article class="prayer-card"><div class="prayer-icon">☀</div><span>Izlazak sunca</span><strong id="sunrise">—:—</strong></article>
+      <article class="prayer-card"><div class="prayer-icon">☼</div><span>Podne</span><strong id="dhuhr">—:—</strong></article>
+      <article class="prayer-card"><div class="prayer-icon">☁</div><span>Ikindija</span><strong id="asr">—:—</strong></article>
+      <article class="prayer-card"><div class="prayer-icon">☀</div><span>Akšam</span><strong id="maghrib">—:—</strong></article>
+      <article class="prayer-card"><div class="prayer-icon">☾</div><span>Jacija</span><strong id="isha">—:—</strong></article>
+    </section>
+
+    <section class="date-strip">
+      <div class="date-block"><span class="calendar-icon">▦</span><div><small>HIDŽRETSKI DATUM</small><strong id="hijri-bottom">—</strong></div></div>
+      <div class="motto">Neka Allah primi naša dobra djela.</div>
+      <div class="date-block right"><span class="calendar-icon">▦</span><div><small>GREGORIJANSKI DATUM</small><strong id="gregorian-bottom">—</strong></div></div>
+    </section>
+    <footer class="footer-verse" id="ayah">„O vjernici! Tražite pomoć strpljenjem i namazom. Zaista, Allah je uz strpljive.” <small>(El-Bekare, 153)</small></footer>
+    <div class="status" id="status">Vremenska zona: Europe/Sarajevo · Mihatovići kod Tuzle</div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+{
+  "days": {
+    "2026-12-28": {
+      "fajr": "05:36",
+      "sunrise": "07:14",
+      "dhuhr": "11:48",
+      "asr": "13:59",
+      "maghrib": "16:22",
+      "isha": "17:48"
+    },
+    "2026-12-29": {
+      "fajr": "05:36",
+      "sunrise": "07:14",
+      "dhuhr": "11:49",
+      "asr": "13:59",
+      "maghrib": "16:22",
+      "isha": "17:49"
+    },
+    "2026-12-30": {
+      "fajr": "05:36",
+      "sunrise": "07:14",
+      "dhuhr": "11:50",
+      "asr": "14:00",
+      "maghrib": "16:23",
+      "isha": "17:50"
+    },
+    "2026-12-31": {
+      "fajr": "05:36",
+      "sunrise": "07:14",
+      "dhuhr": "11:50",
+      "asr": "14:01",
+      "maghrib": "16:24",
+      "isha": "17:51"
+      }
+    },
+  
+"ayahs": [
+  {
+    "text": "Zaista, s mukom je i last.",
+    "reference": "El-Inširah, 6"
+  },
+  {
+    "text": "Allah nikoga ne opterećuje preko mogućnosti njegovih.",
+    "reference": "El-Bekare, 286"
+  },
+  {
+    "text": "A srca se, doista, kad se Allah spomene, smiruju.",
+    "reference": "Er-Ra'd, 28"
+  },
+  {
+    "text": "I ne gubite nadu u Allahovu milost.",
+    "reference": "Ez-Zumer, 53"
+  },
+  {
+    "text": "Allah je, zaista, uz strpljive.",
+    "reference": "El-Bekare, 153"
+  },
+  {
+    "text": "Sjećajte se vi Mene, i Ja ću se vas sjetiti.",
+    "reference": "El-Bekare, 152"
+  },
+  {
+    "text": "Možda nešto ne volite, a ono je dobro za vas.",
+    "reference": "El-Bekare, 216"
+  },
+  {
+    "text": "Ne gubite hrabrost i ne žalostite se.",
+    "reference": "Ali Imran, 139"
+  },
+  {
+    "text": "A kada se odlučiš, onda se pouzdaj u Allaha.",
+    "reference": "Ali Imran, 159"
+  },
+  {
+    "text": "Dogodit će nam se samo ono što nam Allah odredi.",
+    "reference": "Et-Tevbe, 51"
+  },
+  {
+    "text": "Na Zemlji nema nijednog živog bića, a da ga Allah ne opskrbljuje.",
+    "reference": "Hud, 6"
+  },
+  {
+    "text": "Ako budete zahvalni, Ja ću vam, sigurno, još više dati.",
+    "reference": "Ibrahim, 7"
+  },
+  {
+    "text": "Ko čini dobro, bio muškarac ili žena, a vjernik je, proživjet će lijep život.",
+    "reference": "En-Nahl, 97"
+  },
+  {
+    "text": "Kur'an je lijek i milost vjernicima.",
+    "reference": "El-Isra, 82"
+  },
+  {
+    "text": "One koji se zbog Nas budu borili, Mi ćemo putevima Našim uputiti.",
+    "reference": "El-Ankebut, 69"
+  },
+  {
+    "text": "Zar nije Allah dovoljan robu Svome?",
+    "reference": "Ez-Zumer, 36"
+  },
+  {
+    "text": "Molite Me, Ja ću vam se odazvati.",
+    "reference": "Gafir, 60"
+  },
+  {
+    "text": "Onima koji govore: Gospodar naš je Allah, pa ustraju, dolaze meleki.",
+    "reference": "Fussilet, 30"
+  },
+  {
+    "text": "A doista, s teškoćom je i olakšanje.",
+    "reference": "El-Inširah, 5"
+  },
+  {
+    "text": "Gospodar tvoj nije te ni napustio ni omrznuo.",
+    "reference": "Ed-Duha, 3"
+  },
+  {
+    "text": "A onome ko se Allaha boji, On će izlaz naći.",
+    "reference": "Et-Talak, 2"
+  },
+  {
+    "text": "I opskrbit će ga odakle se i ne nada.",
+    "reference": "Et-Talak, 3"
+  },
+  {
+    "text": "Ne žalosti se, Allah je s nama.",
+    "reference": "Et-Tevbe, 40"
+  },
+  {
+    "text": "Ja sam, zaista, blizu. Odazivam se molbi molitelja kada Me zamoli.",
+    "reference": "El-Bekare, 186"
+  },
+  {
+    "text": "Allah voli dobročinitelje.",
+    "reference": "Ali Imran, 134"
+  },
+  {
+    "text": "I neka vas mržnja prema nekim ljudima ne navede da nepravedni budete.",
+    "reference": "El-Maide, 8"
+  },
+  {
+    "text": "Allah je s onima koji Ga se boje i koji dobra djela čine.",
+    "reference": "En-Nahl, 128"
+  },
+  {
+    "text": "A Allah je najbolji čuvar i On je najmilostiviji.",
+    "reference": "Jusuf, 64"
+  },
+  {
+    "text": "Gospodaru moj, povećaj mi znanje!",
+    "reference": "Ta-Ha, 114"
+  },
+  {
+    "text": "Gospodaru naš, podari nam dobro i na ovom i na onom svijetu.",
+    "reference": "El-Bekare, 201"
+  },
+  {
+    "text": "Zaista Allah neće izmijeniti stanje jednog naroda dok on ne izmijeni sebe.",
+    "reference": "Er-Ra'd, 11"
+  },
+  {
+    "text": "Allah je s vama gdje god bili.",
+    "reference": "El-Hadid, 4"
+  },
+  {
+    "text": "I budite strpljivi, jer Allah je, zaista, uz strpljive.",
+    "reference": "El-Enfal, 46"
+  },
+  {
+    "text": "Dobro i zlo nisu isto. Zlo dobrim uzvrati.",
+    "reference": "Fussilet, 34"
+  },
+  {
+    "text": "Allah nikome ne čini ni koliko trun nepravde.",
+    "reference": "En-Nisa, 40"
+  },
+  {
+    "text": "A ko se Allaha bude bojao, On će mu njegove poslove olakšati.",
+    "reference": "Et-Talak, 4"
+  },
+  {
+    "text": "On je s vama gdje god bili.",
+    "reference": "El-Hadid, 4"
+  },
+  {
+    "text": "Zahvaljujte Mi i nemojte biti nezahvalni.",
+    "reference": "El-Bekare, 152"
+  },
+  {
+    "text": "Allah voli one koji se kaju i voli one koji se čiste.",
+    "reference": "El-Bekare, 222"
+  },
+  {
+    "text": "Zaista Allah naređuje pravdu i dobročinstvo.",
+    "reference": "En-Nahl, 90"
+  },
+  {
+    "text": "A Allah je s vjernicima.",
+    "reference": "El-Enfal, 19"
+  },
+  {
+    "text": "I činite dobro, Allah zaista voli dobročinitelje.",
+    "reference": "El-Bekare, 195"
+  },
+  {
+    "text": "Allah je zaštitnik onih koji vjeruju.",
+    "reference": "El-Bekare, 257"
+  },
+  {
+    "text": "On je Onaj koji prima pokajanje od robova Svojih.",
+    "reference": "Eš-Šura, 25"
+  },
+  {
+    "text": "A Allah je neizmjerno dobar prema robovima Svojim.",
+    "reference": "Eš-Šura, 19"
+  },
+  {
+    "text": "I Allahu se svi zajedno pokajte, o vjernici, da biste postigli ono što želite.",
+    "reference": "En-Nur, 31"
+  },
+  {
+    "text": "Gospodar vaš je rekao: Zovite Me, Ja ću vam se odazvati.",
+    "reference": "Gafir, 60"
+  },
+  {
+    "text": "Onaj ko se u Allaha uzda, On mu je dovoljan.",
+    "reference": "Et-Talak, 3"
+  },
+  {
+    "text": "Allah je blag prema robovima Svojim.",
+    "reference": "Eš-Šura, 19"
+  },
+  {
+    "text": "A Allah najbolje zna šta je u srcima.",
+    "reference": "Ali Imran, 154"
+  },
+  {
+    "text": "I govori ljudima lijepe riječi.",
+    "reference": "El-Bekare, 83"
+  },
+  {
+    "text": "Strpljivo podnosite ono što vas zadesi.",
+    "reference": "Lukman, 17"
+  },
+  {
+    "text": "Allah je najbolji od onih koji opskrbu daju.",
+    "reference": "El-Džumu'a, 11"
+  },
+  {
+    "text": "On je Prvi i Posljednji, Vidljivi i Nevidljivi.",
+    "reference": "El-Hadid, 3"
+  },
+  {
+    "text": "A ko oprosti i izmiri se, njegova nagrada je kod Allaha.",
+    "reference": "Eš-Šura, 40"
+  },
+  {
+    "text": "Zaista Allah voli one koji se na Njega oslanjaju.",
+    "reference": "Ali Imran, 159"
+  },
+  {
+    "text": "I Allahu pripadaju najljepša imena, pa Ga njima zovite.",
+    "reference": "El-A'raf, 180"
+  },
+  {
+    "text": "Gospodar naš, oprosti nama i braći našoj koja su nas u vjeri pretekla.",
+    "reference": "El-Hašr, 10"
+  },
+  {
+    "text": "A Allah je najbolji pomagač.",
+    "reference": "Ali Imran, 150"
+  },
+  {
+    "text": "I On je s vama gdje god bili.",
+    "reference": "El-Hadid, 4"
+   }
+  ]
+}
+
+
+
+
+
+  

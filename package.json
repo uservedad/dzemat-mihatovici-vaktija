@@ -1,0 +1,16 @@
+{
+  "name": "dzemat_mihatovici_vaktija",
+  "version": "1.0.0",
+  "description": "Ovo je prva vizuelna implementacija rasporeda prema dostavljenoj referentnoj slici, s posebnom pozadinskom ilustracijom bez ugrađenog teksta ili vremena: - tamnozelena i zlatna paleta; - centralni sat, datumi i trenutni namaz; - šest kartica vaktije; - donja traka s datumima i kur'anskim ajetom; - ciljano za široki ekran 16:9.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

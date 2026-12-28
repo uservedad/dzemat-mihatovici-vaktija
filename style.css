@@ -1,0 +1,93 @@
+*{box-sizing:border-box}
+:root{--gold:#e5c27a;--gold2:#a77a35;--ink:#041711;--panel:#06251c;--cream:#fff0ce}
+html,body{margin:0;width:100%;height:100%;background:#03120f;color:var(--cream);font-family:"Libre Baskerville",Georgia,serif}
+body{display:grid;place-items:center;overflow:hidden}
+.screen{position:relative;width:min(100vw,177.78vh);height:min(100vh,56.25vw);min-height:540px;overflow:hidden;padding:2.1% 4.2% 1.4%;display:flex;flex-direction:column;justify-content:space-between;background:
+linear-gradient(180deg,rgba(2,14,10,.52) 0%,rgba(2,20,14,.46) 38%,rgba(2,22,16,.90) 72%,rgba(2,15,11,.98) 100%),
+url("background.png") center center / 100% 100% no-repeat,
+#061b16;border:3px solid #9f783c;box-shadow:inset 0 0 0 5px #07150f,inset 0 0 0 7px #b28a4a,inset 0 0 80px #000}
+.screen:before{content:"";position:absolute;inset:10px;border:1px solid rgba(218,180,105,.65);pointer-events:none}
+.screen:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.32;background:
+radial-gradient(circle at 14% 35%,#f7d99a 0 1px,transparent 2px),
+radial-gradient(circle at 82% 25%,#f7d99a 0 1px,transparent 2px),
+radial-gradient(circle at 71% 12%,#f7d99a 0 1px,transparent 2px),
+radial-gradient(circle at 33% 20%,#f7d99a 0 1px,transparent 2px)}
+.corner{position:absolute;width:13%;height:18%;border-color:var(--gold);opacity:.72;z-index:1}
+.corner-tl{top:0;left:0;border-top:3px double;border-left:3px double;border-radius:0 0 90% 0}
+.corner-tr{top:0;right:0;border-top:3px double;border-right:3px double;border-radius:0 0 0 90%}
+.corner-bl{bottom:0;left:0;border-bottom:3px double;border-left:3px double;border-radius:0 90% 0 0}
+.corner-br{bottom:0;right:0;border-bottom:3px double;border-right:3px double;border-radius:90% 0 0 0}
+.masthead{position:relative;display:grid;grid-template-columns:1fr 1.4fr 1fr;align-items:start;min-height:18%;z-index:2}
+.bismillah{font-family:serif;color:#e5c27a;font-size:clamp(12px,1.6vw,27px);padding:1.4% 0 0 7%;white-space:nowrap}
+.brand{text-align:center;position:relative}
+.crescent{font-size:clamp(25px,3.4vw,54px);color:var(--gold);line-height:.9;text-shadow:0 0 14px #d7a34c}
+.crescent span{font-size:.45em}
+.eyebrow{font-family:Cinzel,serif;font-size:clamp(11px,1.15vw,19px);letter-spacing:.25em;margin-top:4px;color:#f4dfb1}
+h1{font-family:Cinzel,serif;font-size:clamp(26px,3.1vw,51px);font-weight:500;letter-spacing:.055em;margin:0;color:#f5d99c;text-shadow:0 2px 10px #b17d37}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:9px auto 0;width:75%;position:relative}
+.rule i{position:absolute;width:9px;height:9px;left:50%;top:-4px;transform:rotate(45deg);border:1px solid var(--gold);background:var(--ink)}
+.top-verse{text-align:center;font-size:clamp(10px,1.15vw,18px);line-height:1.55;padding-top:1%;color:#f4e7c9}
+.top-verse small{display:block;margin-top:5px;font-size:.8em}
+.clock-area{text-align:center;z-index:2;margin-top:-.4%}
+.clock{font-family:Cinzel,Georgia,serif;font-size:clamp(62px,8.1vw,132px);line-height:1;color:#ffe3a0;letter-spacing:.025em;text-shadow:0 0 10px #e5b95c,0 0 28px rgba(223,163,67,.36)}
+.date-line{font-size:clamp(13px,1.55vw,25px);margin-top:5px;color:#fff0d0}
+.hijri-line{font-size:clamp(11px,1.2vw,19px);margin-top:9px;color:#ecd29b}
+.now-panel{align-self:center;width:67%;min-height:15%;display:grid;grid-template-columns:.6fr 1.35fr 2px 1.5fr;align-items:center;text-align:center;padding:1% 2%;position:relative;background:linear-gradient(90deg,#09251b,#031810 45%,#09251b);border:2px solid var(--gold);outline:1px solid rgba(233,198,124,.35);box-shadow:0 0 18px rgba(210,162,79,.22),inset 0 0 22px rgba(0,0,0,.65);clip-path:polygon(3% 0,97% 0,100% 50%,97% 100%,3% 100%,0 50%)}
+.mosque-mark{font-size:clamp(28px,4vw,62px);color:var(--gold)}
+.panel-label{display:block;font-size:clamp(10px,1.1vw,17px);white-space:nowrap;color:#f5e6c7}
+.current strong{display:block;font-family:Cinzel,serif;font-size:clamp(24px,3.1vw,50px);font-weight:500;color:#f3d18d;letter-spacing:.07em}
+.panel-divider{height:75%;background:linear-gradient(transparent,var(--gold),transparent)}
+.countdown strong{display:block;font-family:Cinzel,serif;font-size:clamp(26px,3.5vw,56px);font-weight:500;color:#ffdfa0;text-shadow:0 0 12px rgba(229,179,92,.45)}
+.prayer-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.15%;z-index:2;margin:0 -.7%}
+.prayer-card{position:relative;min-width:0;min-height:17%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:1.1% .5%;background:linear-gradient(180deg,rgba(6,39,29,.95),rgba(2,21,15,.98));border:1px solid #bd9652;outline:1px solid rgba(206,169,99,.25);border-radius:22% 22% 9px 9px;box-shadow:inset 0 0 16px rgba(0,0,0,.6)}
+.prayer-card:before{content:"";position:absolute;top:-1px;left:18%;right:18%;height:20%;border-top:1px solid var(--gold);border-radius:50%}
+.prayer-icon{font-size:clamp(23px,3vw,48px);line-height:1;color:#f3d18a;text-shadow:0 0 10px rgba(239,190,97,.4)}
+.prayer-card span{font-size:clamp(10px,1.15vw,18px);text-transform:uppercase;white-space:nowrap}
+.prayer-card strong{font-family:Cinzel,serif;font-size:clamp(23px,2.8vw,45px);font-weight:500;color:#fff4dd;white-space:nowrap}
+.prayer-card.active{border:2px solid #ffe29a;box-shadow:0 0 18px #e6b75e,inset 0 0 22px rgba(218,168,82,.22);transform:translateY(-3px)}
+.date-strip{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:center;gap:1%;padding:1% 2%;border-top:2px solid var(--gold2);border-bottom:2px solid var(--gold2);background:rgba(1,16,12,.7);z-index:2}
+.date-block{display:flex;align-items:center;gap:12px}
+.date-block.right{justify-content:flex-end;text-align:right}
+.calendar-icon{font-size:clamp(23px,2.6vw,42px);color:var(--gold)}
+.date-block small{display:block;font-size:clamp(9px,.9vw,14px);letter-spacing:.05em}
+.date-block strong{display:block;font-size:clamp(10px,1.1vw,17px);font-weight:400;margin-top:3px}
+.motto{text-align:center;font-size:clamp(12px,1.5vw,24px);font-style:italic;color:#f5dfb2}
+.footer-verse{text-align:center;z-index:2;font-size:clamp(11px,1.3vw,20px);font-style:italic;color:#f5e4c4;padding:.2% 2%;border-bottom:1px solid rgba(214,175,101,.7)}
+.footer-verse small{font-style:normal;font-size:.72em;white-space:nowrap}
+.status{text-align:center;font:10px Arial,sans-serif;color:rgba(232,207,157,.55);z-index:2;letter-spacing:.08em}
+@media(max-aspect-ratio:4/3){body{overflow:auto}.screen{width:100vw;height:auto;min-height:100vh;aspect-ratio:auto;padding:24px 18px;gap:24px}.masthead{grid-template-columns:1fr}.bismillah,.top-verse{display:none}.brand{grid-column:1}.clock{font-size:17vw}.now-panel{width:100%;grid-template-columns:.4fr 1fr 2px 1.2fr}.prayer-grid{grid-template-columns:repeat(3,1fr);gap:10px}.prayer-card{min-height:120px}.date-strip{grid-template-columns:1fr}.motto{order:3}.date-block.right{justify-content:flex-start;text-align:left}.footer-verse{line-height:1.6}}
+
+/* Gornji desni ugao ostaje bez ajeta; ajet se prikazuje samo pri dnu ekrana. */
+.top-verse{display:none}
+
+
+/* Svjetlosni odsjaji centrirani tačno unutar četiri fenjera na pozadini. */
+.lantern-light{
+  position:absolute;
+  z-index:1;
+  width:clamp(28px,3.6vw,56px);
+  aspect-ratio:1;
+  border-radius:50%;
+  pointer-events:none;
+  background:radial-gradient(circle,rgba(255,244,199,.52) 0%,rgba(255,210,126,.30) 24%,rgba(255,170,72,.11) 48%,transparent 72%);
+  filter:blur(3px);
+  opacity:.48;
+  mix-blend-mode:screen;
+  transform:translate(-50%,-50%);
+  animation:lantern-flicker 3.4s ease-in-out infinite;
+}
+/* Lijevi mali fenjer */
+.lantern-left-a{left:7.3%;top:32.2%;animation-delay:-.7s}
+/* Lijevi veliki fenjer */
+.lantern-left-b{left:11.5%;top:24.3%;width:clamp(34px,4.2vw,66px);animation-delay:-1.8s}
+/* Desni veliki fenjer */
+.lantern-right-a{right:11%;top:24.3%;width:clamp(34px,4.2vw,66px);animation-delay:-1.2s}
+/* Desni mali fenjer */
+.lantern-right-b{right:6.7%;top:35%;animation-delay:-2.4s}
+@keyframes lantern-flicker{
+  0%,100%{opacity:.42;transform:scale(.88);filter:blur(6px) brightness(.9)}
+  22%{opacity:.72;transform:scale(1.08);filter:blur(4px) brightness(1.25)}
+  48%{opacity:.53;transform:scale(.96);filter:blur(5px) brightness(1.05)}
+  70%{opacity:.82;transform:scale(1.13);filter:blur(4px) brightness(1.35)}
+}
+@media(prefers-reduced-motion:reduce){.lantern-light{animation:none;opacity:.58}}
